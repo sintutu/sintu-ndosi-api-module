@@ -1,0 +1,15 @@
+{
+	"id": "731f0795-053c-4c6a-8112-8c1148d3a313",
+	"values": [
+		{
+			"key": "baseUri",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		}
+	],
+	"name": "Sintu Tonjeni's Workspace Globals",
+	"_postman_variable_scope": "globals",
+	"_postman_exported_at": "2026-03-10T21:11:44.428Z",
+	"_postman_exported_using": "Postman/12.1.1"
+}
